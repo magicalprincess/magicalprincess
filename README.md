@@ -23,7 +23,7 @@ $\color{#FCA0DF}{\textsf{hai , im zix !}}$ [strawpage](https://zixzixzix.straw.p
 
 LA PEACE SQUAD
 
- <a href="https://github.com/spring-fever">Aero</a>  <a href="https://github.com/starryscreamer">Kal</a> <a href="https://github.com/CAPTAINHORROS">Ollie</a> 
+ <a href="https://github.com/spring-fever">Aero</a>  <a href="https://github.com/starryscreamer">Kal</a> <a href="https://github.com/CAPTAINHORRORS">Ollie</a> 
 
 MY GOAT :
 <a href="https://github.com/Timebattle">Cody</a> WADDUP
